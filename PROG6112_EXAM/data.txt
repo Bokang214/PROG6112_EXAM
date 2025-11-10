@@ -1,0 +1,7 @@
+Data Log
+*******************************
+Total Sales: 2200
+Average Sales: 367
+Sales over Limit: 2
+Sales under Limit: 4
+*******************************
